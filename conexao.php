@@ -1,10 +1,8 @@
 <?php
-$usuario = "root";
-$senha = "Gudug@2008";
 $host = "localhost";
 $banco = "projeto_php_mysql";
 $usuario = "root";
-$senha = ""; // Se o seu MySQL tiver senha (como no Mac/MAMP), coloque-a aqui
+$senha = "Gudug@2008"; // Se o seu MySQL tiver senha (como no Mac/MAMP), coloque-a aqui
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$banco;charset=utf8mb4", $usuario, $senha);
